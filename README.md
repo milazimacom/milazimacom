@@ -4,7 +4,7 @@
 
 ### Mila Zima
 
-Pop singer with a husky alto. Generated face, generated voice, real decisions by two people in Prague. Everything about her is in the open: how she looks, how every shot of her films was made and what it cost, and the rules for making your own pictures and songs of her.
+Pop singer with a husky alto. Generated face, generated voice, real decisions by two people. Everything about her is in the open: how she looks, how every shot of her films was made and what it cost, and the rules for making your own pictures and songs of her.
 
 - **[mila-zima](https://github.com/milazimacom/mila-zima)** · her kit: reference pictures, `mila.json`, ready prompts, fan licence
 - **[virtual-artist-mcp](https://github.com/milazimacom/virtual-artist-mcp)** · the read-only MCP server behind `milazima.com/mcp`, for any character, no dependencies
