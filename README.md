@@ -6,8 +6,12 @@
 
 Pop singer with a husky alto. Generated face, generated voice, real decisions by two people. Everything about her is in the open: how she looks, how every shot of her films was made and what it cost, and the rules for making your own pictures and songs of her.
 
-- **[mila-zima](https://github.com/milazimacom/mila-zima)** · her kit: reference pictures, `mila.json`, ready prompts, fan licence
-- **[virtual-artist-mcp](https://github.com/milazimacom/virtual-artist-mcp)** · the read-only MCP server behind `milazima.com/mcp`, for any character, no dependencies
+**Start here**
+
+- Make a picture of her in a minute: [mila-zima](https://github.com/milazimacom/mila-zima) · her kit: reference pictures, `mila.json`, ready prompts, fan licence
+- See how it is actually done: [songs/](https://github.com/milazimacom/mila-zima/tree/main/songs) (every release, the chosen take and why) · [films/](https://github.com/milazimacom/mila-zima/tree/main/films) (180 shots with prompt, model, cost, face score) · [process/](https://github.com/milazimacom/mila-zima/tree/main/process) (the face gate, the voice gate, the agents)
+- Run the same thing for your own character: [virtual-artist-mcp](https://github.com/milazimacom/virtual-artist-mcp) · the read-only MCP server behind `milazima.com/mcp`, one file, no dependencies
+- Made something? [Open a fan work issue](https://github.com/milazimacom/mila-zima/issues/new?template=fan-work.yml)
 
 ```json
 { "mcpServers": { "mila-zima": { "type": "http", "url": "https://milazima.com/mcp" } } }
