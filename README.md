@@ -18,7 +18,6 @@ Made by Tomas and Gry. Fan work is free with an AI label. Commercial use needs p
 - [Crew](https://milazima.com/crew/): band, violins, dancers and voices. The faces are generated and the names are invented
 - [House](https://milazima.com/house/): a white hillside house in the Studio City hills of Los Angeles, room by room. Every picture is generated
 - [Car](https://milazima.com/car/): a pink-wrapped BMW 4 Series coupé, with the locked colours and nine reference frames
-- [Music](https://milazima.com/#music): the released songs
 - [Stages](https://milazima.com/stages/): how she is made, in six steps
 - [Make](https://milazima.com/kit/): reference pictures, ready prompts, the rules, and a read-only MCP server. Free for fans
 - [DNA](https://milazima.com/dna/): the character sheet
