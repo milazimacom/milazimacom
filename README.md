@@ -47,18 +47,22 @@ Made something? [Open a fan work issue](https://github.com/milazimacom/mila-zima
 
 ### Released songs
 
-Store codes below are the public ISRC (recording) and UPC (release), read from Deezer on 7 December 2026. Porcelain and Have You Forgotten Me are covers. Their DistroKid cover-licence ids are on the licence row. Porcelain (Acoustic) is a YouTube film only. It was not sent to the stores, so it has no ISRC and no UPC.
+ISRC is the recording code. UPC is the release code. Both were read from the DistroKid release on 7 December 2026. Where a store already lists the song, the same codes are on Deezer. Porcelain and Have You Forgotten Me are the two covers with a DistroKid cover licence. The number is the licence id on DistroKid's cover-licence page. The other songs are originals, so that column is empty. Porcelain (Acoustic) is a YouTube film only. It was not sent to the stores.
 
-| Song | ISRC | UPC | Cover licence |
+| Song | ISRC | UPC | DistroKid cover licence |
 | --- | --- | --- | --- |
+| The Strong One | QTAJE2613370 | 721908782552 | |
+| [This Year's Mine](https://youtu.be/xKvRfJypYQY) | QTAJD2640538 | 721900215386 | |
 | [Love This Life (Concert Version)](https://youtu.be/2KgtKucFcA4) | QTAFF2611406 | 700072032946 | |
 | [Right Now](https://youtu.be/mTfjCUPhkgc) | QTAFC2631766 | 720575368465 | |
 | [Love This Life](https://youtu.be/fSMHbbvXQBo) | QTAFC2611114 | 720575486398 | |
-| [Porcelain](https://youtu.be/8Chi_77YE7Y) | QTAFF2627824 | 720575907671 | 02C8C9F4-96AC-4843-8DD98A2CCD58F0F6 |
-| [Porcelain (Acoustic)](https://youtu.be/sNuqTD5FvQE) | | | YouTube only |
-| [Have You Forgotten Me](https://youtu.be/swPUWHr7VEM) | QTAFC2667749 | 720575913764 | 5A10E3EA-F230-4990-8C942DE0C8D8A177 |
+| [Porcelain](https://youtu.be/8Chi_77YE7Y) | QTAFF2627824 | 720575907671 | 125007566 |
+| [Porcelain (Acoustic)](https://youtu.be/sNuqTD5FvQE) | | | |
+| [Have You Forgotten Me](https://youtu.be/swPUWHr7VEM) | QTAFC2667749 | 720575913764 | 125005895 |
 | [Where You Left Me](https://youtu.be/BD32hFcKCck) | QTAFA2681999 | 700074021979 | |
 | [The Best Thing Was Me](https://youtu.be/RW3MvH4GlDw) | QTAFA2682002 | 700074012717 | |
+
+The Strong One and This Year's Mine are delivered to stores. On 7 December 2026 Deezer had no page for either, so there is no store link here yet. Cry for the Both of Us is uploaded and is not delivered to stores yet, so it has no ISRC and no cover licence here.
 
 Also on [Spotify](https://open.spotify.com/artist/1tlgITZKCUs2qP8u7AxXu4), [Apple Music](https://music.apple.com/us/artist/mila-zima/6838108012) and [Deezer](https://www.deezer.com/artist/429578071).
 
