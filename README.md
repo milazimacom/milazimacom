@@ -46,12 +46,14 @@ Made something? [Open a fan work issue](https://github.com/milazimacom/mila-zima
 
 ### Released songs
 
-ISRC is the recording code. UPC is the release code. Both were read from the DistroKid release on 7 December 2026. Where a store already lists the song, the same codes are on Deezer. Porcelain and Have You Forgotten Me are the two covers with a DistroKid cover licence. The number is the licence id on DistroKid's cover-licence page. The other songs are originals, so that column is empty. Porcelain (Acoustic) is a YouTube film only. It was not sent to the stores.
+ISRC is the recording code. UPC is the release code. Both were read from the DistroKid release. The Strong One, Lost on Purpose and Cry for the Both of Us were read on 12 December 2026, when their store pages were up. This Year's Mine UPC is the code read on 7 December 2026. Porcelain and Have You Forgotten Me are covers; the number is the DistroKid cover-licence id. Cry for the Both of Us is a cover too; that licence id is not in this note. The other songs are originals, so that column is empty. Porcelain (Acoustic) is a YouTube film only. It was not sent to the stores.
 
 | Song | ISRC | UPC | DistroKid cover licence |
 | --- | --- | --- | --- |
-| The Strong One | QTAJE2613370 | 721908782552 | |
-| [This Year's Mine](https://youtu.be/xKvRfJypYQY) | QTAJD2640538 | 721900215386 | |
+| [The Strong One](https://youtu.be/BTqt8QMYGdU) | QTAJH2676197 | 722000437371 | |
+| [Lost on Purpose](https://youtu.be/JlUvawsK4vs) | QTAJH2649064 | 722000718999 | |
+| [This Year's Mine](https://youtu.be/WnSagk-52DE) | QTAJD2640538 | 721900215386 | |
+| [Cry for the Both of Us](https://youtu.be/gZiSOq_FGlI) | QTAJF2643107 | 721687105863 | |
 | [Love This Life (Concert Version)](https://youtu.be/2KgtKucFcA4) | QTAFF2611406 | 700072032946 | |
 | [Right Now](https://youtu.be/mTfjCUPhkgc) | QTAFC2631766 | 720575368465 | |
 | [Love This Life](https://youtu.be/fSMHbbvXQBo) | QTAFC2611114 | 720575486398 | |
@@ -61,8 +63,8 @@ ISRC is the recording code. UPC is the release code. Both were read from the Dis
 | [Where You Left Me](https://youtu.be/BD32hFcKCck) | QTAFA2681999 | 700074021979 | |
 | [The Best Thing Was Me](https://youtu.be/RW3MvH4GlDw) | QTAFA2682002 | 700074012717 | |
 
-The Strong One and This Year's Mine are delivered to stores. On 7 December 2026 Deezer had no page for either, so there is no store link here yet. Cry for the Both of Us is uploaded and is not delivered to stores yet, so it has no ISRC and no cover licence here.
+The Strong One is on [Deezer](https://www.deezer.com/album/1168019142). Lost on Purpose is on [Apple Music](https://music.apple.com/us/album/lost-on-purpose/6845946191?i=6845946192) and [Deezer](https://www.deezer.com/album/1167576512). This Year's Mine is on [Spotify](https://open.spotify.com/album/1BejDwokGd74lnYu0qaFZH) and [Apple Music](https://music.apple.com/us/album/this-years-mine/6843214378?i=6843214379). Cry for the Both of Us is on [Apple Music](https://music.apple.com/us/album/cry-for-the-both-of-us/6845959428?i=6845959431) and [Deezer](https://www.deezer.com/album/1167605202). The older singles are on Spotify, Apple Music and Deezer. Porcelain (Acoustic) is on YouTube only.
 
-Also on [Spotify](https://open.spotify.com/artist/1tlgITZKCUs2qP8u7AxXu4), [Apple Music](https://music.apple.com/us/artist/mila-zima/6838108012) and [Deezer](https://www.deezer.com/artist/429578071).
+Also on [Spotify](https://open.spotify.com/artist/1tlgITZKCUs2qP8u7AxXu4), [Apple Music](https://music.apple.com/us/artist/mila-zima/6838108012), [Deezer](https://www.deezer.com/artist/429578071) and [MusicBrainz](https://musicbrainz.org/artist/c62ca76d-3426-4a36-a44d-2d1c5e0bbc49).
 
-[milazima.com](https://milazima.com/) · [YouTube](https://www.youtube.com/@milazimacom) · [Instagram](https://www.instagram.com/milazimacom/) · [Write her a song](https://milazima.com/write/)
+[milazima.com](https://milazima.com/) · [YouTube](https://www.youtube.com/@milazimacom) · [Instagram](https://www.instagram.com/milazimacom/) · [MusicBrainz](https://musicbrainz.org/artist/c62ca76d-3426-4a36-a44d-2d1c5e0bbc49) · [Write her a song](https://milazima.com/write/)
