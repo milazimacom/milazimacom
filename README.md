@@ -18,9 +18,10 @@ Made by Tomas and Gry. Fan work is free with an AI label. Commercial use needs p
 - [Crew](https://milazima.com/crew/): band, violins, dancers and voices. The faces are generated and the names are invented
 - [House](https://milazima.com/house/): a white hillside house in the Studio City hills of Los Angeles, room by room. Every picture is generated
 - [Car](https://milazima.com/car/): a pink-wrapped BMW 4 Series coupé, with the locked colours and nine reference frames
-- [Stages](https://milazima.com/stages/): how she is made, in six steps
+- [Stages](https://github.com/milazimacom/mila-zima/tree/main/stages): how she is made, in six steps
 - [Make](https://milazima.com/kit/): reference pictures, ready prompts, the rules, and a read-only MCP server. Free for fans
 - [DNA](https://milazima.com/dna/): the character sheet
+- [Press](https://milazima.com/press/): what other people have written about her
 
 ### DNA
 
@@ -46,10 +47,11 @@ Made something? [Open a fan work issue](https://github.com/milazimacom/mila-zima
 
 ### Released songs
 
-ISRC is the recording code. UPC is the release code. Both were read from the DistroKid release. The Strong One, Lost on Purpose and Cry for the Both of Us were read on 12 December 2026, when their store pages were up. This Year's Mine UPC is the code read on 7 December 2026. Porcelain and Have You Forgotten Me are covers; the number is the DistroKid cover-licence id. Cry for the Both of Us is a cover too; that licence id is not in this note. The other songs are originals, so that column is empty. Porcelain (Acoustic) is a YouTube film only. It was not sent to the stores.
+ISRC is the recording code. UPC is the release code. Both were read from the DistroKid release. The Strong One, Lost on Purpose and Cry for the Both of Us were read on 12 December 2026, when their store pages were up. This Year's Mine UPC is the code read on 7 December 2026. After You came out on 15 December 2026. Porcelain and Have You Forgotten Me are covers; the number is the DistroKid cover-licence id. Cry for the Both of Us is a cover too; that licence id is not in this note. The other songs are originals, so that column is empty. Porcelain (Acoustic) is a YouTube film only. It was not sent to the stores.
 
 | Song | ISRC | UPC | DistroKid cover licence |
 | --- | --- | --- | --- |
+| [After You](https://youtu.be/BpAc9ljICKY) | QTAJK2653327 | 722032249027 | |
 | [The Strong One](https://youtu.be/BTqt8QMYGdU) | QTAJH2676197 | 722000437371 | |
 | [Lost on Purpose](https://youtu.be/JlUvawsK4vs) | QTAJH2649064 | 722000718999 | |
 | [This Year's Mine](https://youtu.be/WnSagk-52DE) | QTAJD2640538 | 721900215386 | |
@@ -63,7 +65,7 @@ ISRC is the recording code. UPC is the release code. Both were read from the Dis
 | [Where You Left Me](https://youtu.be/BD32hFcKCck) | QTAFA2681999 | 700074021979 | |
 | [The Best Thing Was Me](https://youtu.be/RW3MvH4GlDw) | QTAFA2682002 | 700074012717 | |
 
-The Strong One is on [Deezer](https://www.deezer.com/album/1168019142). Lost on Purpose is on [Apple Music](https://music.apple.com/us/album/lost-on-purpose/6845946191?i=6845946192) and [Deezer](https://www.deezer.com/album/1167576512). This Year's Mine is on [Spotify](https://open.spotify.com/album/1BejDwokGd74lnYu0qaFZH) and [Apple Music](https://music.apple.com/us/album/this-years-mine/6843214378?i=6843214379). Cry for the Both of Us is on [Apple Music](https://music.apple.com/us/album/cry-for-the-both-of-us/6845959428?i=6845959431) and [Deezer](https://www.deezer.com/album/1167605202). The older singles are on Spotify, Apple Music and Deezer. Porcelain (Acoustic) is on YouTube only.
+Every single is on Spotify, Apple Music and Deezer, with one gap: This Year's Mine is not on Deezer yet. The link of each song on each store is in the [fact sheet](https://milazima.com/mila.md). Porcelain (Acoustic) is on YouTube only.
 
 Also on [Spotify](https://open.spotify.com/artist/1tlgITZKCUs2qP8u7AxXu4), [Apple Music](https://music.apple.com/us/artist/mila-zima/6838108012), [Deezer](https://www.deezer.com/artist/429578071) and [MusicBrainz](https://musicbrainz.org/artist/c62ca76d-3426-4a36-a44d-2d1c5e0bbc49).
 
